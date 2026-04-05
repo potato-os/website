@@ -1,35 +1,80 @@
 @import "tailwindcss";
 
+/* ── Theme tokens ───────────────────────────────────────────── */
+:root {
+  --bg: #07070A;
+  --fg: #E8E0D4;
+  --muted: #9B9484;
+  --accent: #F5A623;
+  --accent-hover: #E09510;
+  --glass: rgba(255, 255, 255, 0.03);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --glass-border-hover: rgba(255, 255, 255, 0.18);
+  --code-bg: rgba(0, 0, 0, 0.4);
+  --card-status-bg: rgba(0, 0, 0, 0.3);
+  --nav-bg: rgba(7, 7, 10, 0.7);
+  --blob-amber: rgba(245, 158, 11, 0.2);
+  --blob-red: rgba(239, 68, 68, 0.15);
+  --blob-emerald: rgba(16, 185, 129, 0.1);
+  --dot-color: rgba(255, 255, 255, 0.04);
+  --text-white: #ffffff;
+}
+
+[data-theme="light"] {
+  --bg: #F8F4EE;
+  --fg: #1C1917;
+  --muted: #78716C;
+  --accent: #D97706;
+  --accent-hover: #B45309;
+  --glass: rgba(28, 25, 23, 0.03);
+  --glass-border: rgba(28, 25, 23, 0.1);
+  --glass-border-hover: rgba(28, 25, 23, 0.18);
+  --code-bg: rgba(28, 25, 23, 0.05);
+  --card-status-bg: rgba(28, 25, 23, 0.04);
+  --nav-bg: rgba(248, 244, 238, 0.8);
+  --blob-amber: rgba(245, 158, 11, 0.08);
+  --blob-red: rgba(239, 68, 68, 0.05);
+  --blob-emerald: rgba(16, 185, 129, 0.04);
+  --dot-color: rgba(28, 25, 23, 0.04);
+  --text-white: #1C1917;
+}
+
 @theme inline {
-  --color-background: #07070A;
-  --color-foreground: #E8E0D4;
-  --color-muted: #9B9484;
-  --color-accent: #F5A623;
-  --color-accent-hover: #E09510;
-  --color-glass: rgba(255, 255, 255, 0.03);
-  --color-glass-border: rgba(255, 255, 255, 0.1);
-  --color-glass-border-hover: rgba(255, 255, 255, 0.18);
+  --color-background: var(--bg);
+  --color-foreground: var(--fg);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-glass: var(--glass);
+  --color-glass-border: var(--glass-border);
+  --color-glass-border-hover: var(--glass-border-hover);
+  --color-code-bg: var(--code-bg);
+  --color-card-status-bg: var(--card-status-bg);
+  --color-nav-bg: var(--nav-bg);
+  --color-text-white: var(--text-white);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
+/* ── Base ────────────────────────────────────────────────────── */
 html {
   scroll-behavior: smooth;
+  font-size: 118.75%;  /* 19px base — ~15% zoom from default 16px */
 }
 
 body {
-  background: var(--color-background);
-  color: var(--color-foreground);
+  background: var(--bg);
+  color: var(--fg);
   font-family: var(--font-sans);
 }
 
-/* Dot grid background overlay */
+/* ── Dot grid background ─────────────────────────────────────── */
 .dot-grid {
-  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-image: radial-gradient(circle, var(--dot-color) 1px, transparent 1px);
   background-size: 32px 32px;
 }
 
-/* Noise texture via SVG filter */
+/* ── Noise texture ───────────────────────────────────────────── */
 .noise::before {
   content: "";
   position: absolute;
@@ -42,55 +87,44 @@ body {
   background-size: 256px 256px;
 }
 
-/* Blob drift animation */
+/* ── Blob drift ──────────────────────────────────────────────── */
 @keyframes blob-drift {
   0%, 100% { transform: translate(0, 0) scale(1); }
   33% { transform: translate(12px, -8px) scale(1.02); }
   66% { transform: translate(-8px, 6px) scale(0.98); }
 }
 
-.blob-animate {
-  animation: blob-drift 20s ease-in-out infinite;
-}
+.blob-animate { animation: blob-drift 20s ease-in-out infinite; }
+.blob-animate-delayed { animation: blob-drift 25s ease-in-out infinite; animation-delay: -8s; }
+.blob-animate-slow { animation: blob-drift 30s ease-in-out infinite; animation-delay: -15s; }
 
-.blob-animate-delayed {
-  animation: blob-drift 25s ease-in-out infinite;
-  animation-delay: -8s;
-}
-
-.blob-animate-slow {
-  animation: blob-drift 30s ease-in-out infinite;
-  animation-delay: -15s;
-}
-
-/* Status pulse */
+/* ── Status pulse ────────────────────────────────────────────── */
 @keyframes pulse-dot {
   0%, 100% { opacity: 1; }
   50% { opacity: 0.5; }
 }
 
-.status-pulse {
-  animation: pulse-dot 2s ease-in-out infinite;
-}
+.status-pulse { animation: pulse-dot 2s ease-in-out infinite; }
 
-/* Staggered fade-in for hero */
+/* ── Staggered fade-in ───────────────────────────────────────── */
 @keyframes fade-up {
-  from {
-    opacity: 0;
-    transform: translateY(16px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
-.animate-fade-up {
-  animation: fade-up 0.6s ease-out both;
-}
-
+.animate-fade-up { animation: fade-up 0.6s ease-out both; }
 .animation-delay-100 { animation-delay: 100ms; }
 .animation-delay-200 { animation-delay: 200ms; }
 .animation-delay-300 { animation-delay: 300ms; }
 .animation-delay-400 { animation-delay: 400ms; }
 .animation-delay-500 { animation-delay: 500ms; }
+
+/* ── Theme toggle ────────────────────────────────────────────── */
+@keyframes toggle-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.theme-toggle-icon {
+  animation: toggle-spin 0.4s ease-out;
+}

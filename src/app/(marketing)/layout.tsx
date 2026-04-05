@@ -8,11 +8,11 @@ export default function MarketingLayout({
 }) {
   return (
     <div className="relative min-h-screen">
-      {/* Background blobs */}
+      {/* Background blobs — colors driven by CSS vars */}
       <div aria-hidden className="pointer-events-none fixed inset-0 overflow-hidden">
-        <div className="absolute -top-24 left-1/2 h-72 w-[42rem] -translate-x-1/2 rounded-full bg-amber-500/20 blur-3xl blob-animate" />
-        <div className="absolute top-48 right-[-10rem] h-72 w-[36rem] rounded-full bg-red-500/15 blur-3xl blob-animate-delayed" />
-        <div className="absolute bottom-[-14rem] left-[-10rem] h-72 w-[44rem] rounded-full bg-emerald-500/10 blur-3xl blob-animate-slow" />
+        <div className="absolute -top-24 left-1/2 h-72 w-[42rem] -translate-x-1/2 rounded-full blur-3xl blob-animate" style={{ background: "var(--blob-amber)" }} />
+        <div className="absolute top-48 right-[-10rem] h-72 w-[36rem] rounded-full blur-3xl blob-animate-delayed" style={{ background: "var(--blob-red)" }} />
+        <div className="absolute bottom-[-14rem] left-[-10rem] h-72 w-[44rem] rounded-full blur-3xl blob-animate-slow" style={{ background: "var(--blob-emerald)" }} />
       </div>
 
       {/* Dot grid overlay */}

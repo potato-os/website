@@ -12,7 +12,7 @@ export function FAQ() {
             <div className="mb-3">
               <Badge>FAQ</Badge>
             </div>
-            <h2 className="text-2xl font-semibold tracking-tight text-white sm:text-3xl">
+            <h2 className="text-2xl font-semibold tracking-tight text-text-white sm:text-3xl">
               Common questions
             </h2>
           </div>

@@ -12,7 +12,7 @@ export function ForDevelopers() {
             <div className="mb-3">
               <Badge>For developers</Badge>
             </div>
-            <h2 className="text-2xl font-semibold tracking-tight text-white sm:text-3xl">
+            <h2 className="text-2xl font-semibold tracking-tight text-text-white sm:text-3xl">
               Use it like a local OpenAI endpoint
             </h2>
           </div>
@@ -21,13 +21,13 @@ export function ForDevelopers() {
         <div className="mt-8 grid gap-5 lg:grid-cols-2">
           {/* API card */}
           <ScrollReveal>
-            <div className="h-full rounded-3xl border border-glass-border bg-white/[0.02] p-6 sm:p-8">
+            <div className="h-full rounded-3xl border border-glass-border bg-glass p-6 sm:p-8">
               <div className="flex items-center gap-3">
-                <div className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-white/10 text-lg">
+                <div className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-glass-border text-lg">
                   🔌
                 </div>
                 <div>
-                  <div className="text-base font-semibold text-white">
+                  <div className="text-base font-semibold text-text-white">
                     OpenAI-compatible API
                   </div>
                   <div className="text-sm text-muted">
@@ -55,13 +55,13 @@ export function ForDevelopers() {
 
           {/* SSH card */}
           <ScrollReveal>
-            <div className="h-full rounded-3xl border border-glass-border bg-white/[0.02] p-6 sm:p-8">
+            <div className="h-full rounded-3xl border border-glass-border bg-glass p-6 sm:p-8">
               <div className="flex items-center gap-3">
-                <div className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-white/10 text-lg">
+                <div className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-glass-border text-lg">
                   🛠️
                 </div>
                 <div>
-                  <div className="text-base font-semibold text-white">
+                  <div className="text-base font-semibold text-text-white">
                     SSH + logs
                   </div>
                   <div className="text-sm text-muted">
@@ -79,8 +79,8 @@ export function ForDevelopers() {
                 <CodeBlock>{SSH_CODE}</CodeBlock>
               </div>
 
-              <div className="mt-5 rounded-2xl border border-glass-border bg-black/30 p-4">
-                <div className="text-sm font-semibold text-white">
+              <div className="mt-5 rounded-2xl border border-glass-border bg-card-status-bg p-4">
+                <div className="text-sm font-semibold text-text-white">
                   Expected dev loop
                 </div>
                 <ol className="mt-2 space-y-1 text-sm text-muted">

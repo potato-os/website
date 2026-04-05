@@ -2,9 +2,9 @@ type ButtonVariant = "primary" | "secondary";
 
 const variants: Record<ButtonVariant, string> = {
   primary:
-    "bg-accent text-black font-semibold hover:bg-accent-hover",
+    "bg-accent text-[#1C1917] font-semibold hover:bg-accent-hover",
   secondary:
-    "border border-glass-border bg-white/5 text-foreground/90 font-semibold hover:bg-white/10",
+    "border border-glass-border bg-glass text-foreground/90 font-semibold hover:bg-glass-border",
 };
 
 export function Button({

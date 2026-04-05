@@ -12,7 +12,7 @@ export function Product() {
             <div className="mb-3">
               <Badge>What Potato OS includes</Badge>
             </div>
-            <h2 className="text-2xl font-semibold tracking-tight text-white sm:text-3xl">
+            <h2 className="text-2xl font-semibold tracking-tight text-text-white sm:text-3xl">
               Everything you need to run local models (and nothing you
               don&apos;t)
             </h2>
@@ -33,10 +33,10 @@ export function Product() {
         </div>
 
         <ScrollReveal>
-          <div className="mt-10 rounded-3xl border border-glass-border bg-white/[0.02] p-6 sm:p-8">
+          <div className="mt-10 rounded-3xl border border-glass-border bg-glass p-6 sm:p-8">
             <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
               <div>
-                <div className="text-sm font-semibold text-white">
+                <div className="text-sm font-semibold text-text-white">
                   MVP boundaries
                 </div>
                 <div className="mt-1 text-sm text-muted">
@@ -46,7 +46,7 @@ export function Product() {
               </div>
               <a
                 href="#faq"
-                className="inline-flex items-center justify-center rounded-xl border border-glass-border bg-white/5 px-4 py-2 text-sm text-foreground/90 transition hover:bg-white/10"
+                className="inline-flex items-center justify-center rounded-xl border border-glass-border bg-glass px-4 py-2 text-sm text-foreground/90 transition hover:bg-glass-border"
               >
                 Read FAQ
               </a>

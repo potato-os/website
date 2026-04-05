@@ -12,7 +12,7 @@ export function HowItWorks() {
             <div className="mb-3">
               <Badge>The flow</Badge>
             </div>
-            <h2 className="text-2xl font-semibold tracking-tight text-white sm:text-3xl">
+            <h2 className="text-2xl font-semibold tracking-tight text-text-white sm:text-3xl">
               Flash &rarr; Boot &rarr; Portal &rarr; Chat
             </h2>
           </div>
@@ -21,12 +21,12 @@ export function HowItWorks() {
         <div className="mt-8 grid gap-5 lg:grid-cols-3">
           {HOW_STEPS.map((step) => (
             <ScrollReveal key={step.step}>
-              <div className="h-full rounded-3xl border border-glass-border bg-white/[0.02] p-6">
+              <div className="h-full rounded-3xl border border-glass-border bg-glass p-6">
                 <div className="flex items-center justify-between">
                   <Badge>Step {step.step}</Badge>
                   <span className="text-sm text-muted">{step.timing}</span>
                 </div>
-                <div className="mt-4 text-base font-semibold text-white">
+                <div className="mt-4 text-base font-semibold text-text-white">
                   {step.title}
                 </div>
                 <p className="mt-2 text-sm leading-6 text-muted">
@@ -42,8 +42,8 @@ export function HowItWorks() {
 
         <div className="mt-10 grid gap-5 md:grid-cols-2">
           <ScrollReveal>
-            <div className="h-full rounded-3xl border border-glass-border bg-gradient-to-br from-white/[0.06] to-white/[0.02] p-6">
-              <div className="text-base font-semibold text-white">
+            <div className="h-full rounded-3xl border border-glass-border bg-gradient-to-br from-glass-border to-glass p-6">
+              <div className="text-base font-semibold text-text-white">
                 Agent-friendly conventions
               </div>
               <p className="mt-2 text-sm leading-6 text-muted">
@@ -58,8 +58,8 @@ export function HowItWorks() {
           </ScrollReveal>
 
           <ScrollReveal>
-            <div className="h-full rounded-3xl border border-glass-border bg-gradient-to-br from-white/[0.06] to-white/[0.02] p-6">
-              <div className="text-base font-semibold text-white">
+            <div className="h-full rounded-3xl border border-glass-border bg-gradient-to-br from-glass-border to-glass p-6">
+              <div className="text-base font-semibold text-text-white">
                 Keep it simple
               </div>
               <p className="mt-2 text-sm leading-6 text-muted">
