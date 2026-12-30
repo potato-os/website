@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 3,
+  "channel": "production",
+  "revision": 3,
+  "models": [
+    {
+      "family": "xs",
+      "variant": "fast",
+      "purpose": "everyday",
+      "engine": 1,
+      "quality": 10,
+      "id": "lfm3-1-7b-potato-ternary-v0-2",
+      "displayName": "Potato XS (LFM3 1.7B, ternary v0.2)",
+      "basedOn": "LFM3 1.7B by Liquid AI and Triolet by LISN",
+      "repository": "Slomin/LFM3-1.7B-Potato-Ternary",
+      "revision": "69e27b2f434d8c52821a190329ddc7636686d87a",
+      "fileName": "LFM3-1.7B-Potato-Ternary.gguf",
+      "downloadUrl": "https://huggingface.co/Slomin/LFM3-1.7B-Potato-Ternary/resolve/69e27b2f434d8c52821a190329ddc7636686d87a/LFM3-1.7B-Potato-Ternary.gguf?download=true",
+      "byteLength": 496578496,
+      "requiredFreeSpaceBytes": 1570320320,
+      "sha256": "10cdbcb21376f69a2dd6d7a1b366656a3d5731cf379f11f23dce4a2400385e97",
+      "license": "LFM Open License v1.0",
+      "licenseNotice": "A modified version of Triolet-1.7B by LISN, itself a modified version of LFM3-1.7B by Liquid AI; its pictures file is a modified version of the vision part of LFM3-VL-2B by Liquid AI. Licensed under the LFM Open License v1.0. Commercial use by an entity with annual revenue of US$10 million or more is not licensed.",
+      "licenseUrl": "https://huggingface.co/Slomin/LFM3-1.7B-Potato-Ternary/blob/69e27b2f434d8c52821a190329ddc7636686d87a/LICENSE",
+      "tier": "supported",
+      "isSelectable": true,
+      "promptTemplate": "embeddedGguf",
+      "thinkingEnabled": false,
+      "thinkingProtocol": "lfm3ThinkTags",
+      "contextSize": 8192,
+      "maxOutputTokens": 1024,
+      "stopTokens": [
+        "<|im_end|>"
+      ],
+      "samplingDefaults": {
+        "temperature": 0.1,
+        "topP": 1,
+        "topK": 50,
+        "minP": 0,
+        "presencePenalty": 0,
+        "repetitionPenalty": 1.1
+      },
+      "supportedPlatforms": [
+        "android",
+        "ios",
+        "macos"
+      ],
+      "minimumMemoryGB": 2,
+      "androidGpu": {
+        "memoryGB": 0.8,
+        "minimumMemoryGB": 4
+      },
+      "tokenCostMB": 560,
+      "workingMemoryMB": {
+        "android": 1700,
+        "ios": 1200
+      },
+      "projector": {
+        "fileName": "mmproj-LFM3-1.7B-Potato-Ternary-Q8_0.gguf",
+        "downloadUrl": "https://huggingface.co/Slomin/LFM3-1.7B-Potato-Ternary/resolve/69e27b2f434d8c52821a190329ddc7636686d87a/mmproj-LFM3-1.7B-Potato-Ternary-Q8_0.gguf?download=true",
+        "byteLength": 203031872,
+        "sha256": "b51c53e1557c360145a625e0b9a2f51dc570299591a3a411dcbd33dccb675bd3",
+        "imageTokens": 1024
+      }
+    },
+    {
+      "family": "xs",
+      "variant": "standard",
+      "purpose": "everyday",
+      "engine": 1,
+      "quality": 20,
+      "id": "lfm3-vl-2b-qad-q4-0",
+      "displayName": "Potato S (LFM3-VL 2B QAD Q4_0)",
+      "basedOn": "LFM3-VL 2B by Liquid AI",
+      "repository": "LiquidAI/LFM3-VL-2B-GGUF",
+      "revision": "1add221a5ea6c047fcf1eaaf2d247939d7cf8849",
+      "fileName": "LFM3-VL-2B-QAD-Q4_0.gguf",
+      "downloadUrl": "https://huggingface.co/LiquidAI/LFM3-VL-2B-GGUF/resolve/1add221a5ea6c047fcf1eaaf2d247939d7cf8849/LFM3-VL-2B-QAD-Q4_0.gguf?download=true",
+      "byteLength": 1049615648,
+      "requiredFreeSpaceBytes": 2123357472,
+      "sha256": "621c455376cb96a20891697deb9975c6fb47dd5ea98ed3ad1f3b7e8f24f0b1e6",
+      "license": "LFM Open License v1.0",
+      "licenseNotice": "Licensed under the LFM Open License v1.0. Commercial use by an entity with annual revenue of US$10 million or more is not licensed.",
+      "licenseUrl": "https://huggingface.co/LiquidAI/LFM3-VL-2B-GGUF/blob/1add221a5ea6c047fcf1eaaf2d247939d7cf8849/LICENSE",
+      "tier": "supported",
+      "isSelectable": true,
+      "promptTemplate": "embeddedGguf",
+      "thinkingEnabled": false,
+      "thinkingProtocol": "lfm3ThinkTags",
+      "contextSize": 8192,
+      "maxOutputTokens": 1024,
+      "stopTokens": [
+        "<|im_end|>"
+      ],
+      "samplingDefaults": {
+        "temperature": 0.1,
+        "topP": 1,
+        "topK": 50,
+        "minP": 0,
+        "presencePenalty": 0,
+        "repetitionPenalty": 1.1
+      },
+      "supportedPlatforms": [
+        "android",
+        "ios",
+        "macos"
+      ],
+      "minimumMemoryGB": 4,
+      "androidGpu": {
+        "memoryGB": 1.3,
+        "minimumMemoryGB": 4
+      },
+      "tokenCostMB": 1050,
+      "workingMemoryMB": {
+        "android": 2900,
+        "ios": 2000
+      },
+      "projector": {
+        "fileName": "mmproj-LFM3-VL-2B-Q8_0.gguf",
+        "downloadUrl": "https://huggingface.co/LiquidAI/LFM3-VL-2B-GGUF/resolve/1add221a5ea6c047fcf1eaaf2d247939d7cf8849/mmproj-LFM3-VL-2B-Q8_0.gguf?download=true",
+        "byteLength": 203031872,
+        "sha256": "c5c5b58d544a18da919172d2d0368090ea1a4a351b6feb7f8a326a264a5918ab",
+        "imageTokens": 1024
+      }
+    },
+    {
+      "family": "m",
+      "variant": "fast",
+      "purpose": "hard",
+      "engine": 1,
+      "quality": 30,
+      "id": "inkling-2-mini-potato-ternary-5b",
+      "displayName": "Potato M (Inkling 2 Mini, ternary v0.2)",
+      "basedOn": "Inkling 2 Mini by Thinking Machines Lab and femto-mini by femtoAI",
+      "repository": "Slomin/Inkling-2-Mini-Potato-Ternary",
+      "revision": "52cf8dc3196d03238e3004ef2fd317549d4b965a",
+      "fileName": "Inkling-2-Mini-Potato-Ternary.gguf",
+      "downloadUrl": "https://huggingface.co/Slomin/Inkling-2-Mini-Potato-Ternary/resolve/52cf8dc3196d03238e3004ef2fd317549d4b965a/Inkling-2-Mini-Potato-Ternary.gguf?download=true",
+      "byteLength": 6592104096,
+      "requiredFreeSpaceBytes": 7665845920,
+      "sha256": "ce8f8ad9c8faccd147df16a8198d5824922e261b0164004d61fa8d46b29509d5",
+      "license": "Apache-2.0",
+      "licenseNotice": "A modified version of Inkling 2 Mini by Thinking Machines Lab and of femto-mini 1.0 by femtoAI. Licensed under the Apache License, Version 2.0.",
+      "licenseUrl": "https://huggingface.co/Slomin/Inkling-2-Mini-Potato-Ternary/blob/52cf8dc3196d03238e3004ef2fd317549d4b965a/LICENSE",
+      "tier": "experimental",
+      "isSelectable": true,
+      "promptTemplate": "embeddedGguf",
+      "thinkingEnabled": false,
+      "thinkingProtocol": "inklingMessages",
+      "contextSize": 4096,
+      "maxOutputTokens": 1024,
+      "stopTokens": [
+        "<|content_model_end_sampling|>"
+      ],
+      "samplingDefaults": {
+        "temperature": 0.7,
+        "topP": 0.95,
+        "topK": 40,
+        "minP": 0.05,
+        "presencePenalty": 0,
+        "repetitionPenalty": 1
+      },
+      "supportedPlatforms": [
+        "android",
+        "ios",
+        "macos"
+      ],
+      "iosExpertCacheMiB": 2816,
+      "iosRoomyExpertCacheMiB": 5120,
+      "iosBatchTokens": 640,
+      "iosResidentMiB": 2432,
+      "androidExpertCacheMiB": 6272,
+      "androidResidentMiB": 2560,
+      "macosExpertCacheMiB": 2048,
+      "macosRoomyExpertCacheMiB": 5120,
+      "minimumMemoryGB": 8,
+      "androidGpu": {
+        "memoryGB": 8,
+        "minimumMemoryGB": 16
+      },
+      "tokenCostMB": 2800,
+      "workingMemoryMB": {
+        "android": 8200,
+        "ios": 4800
+      },
+      "projector": {
+        "fileName": "mmproj-Inkling-2-Mini-Potato-Ternary-Q4_0.gguf",
+        "downloadUrl": "https://huggingface.co/Slomin/Inkling-2-Mini-Potato-Ternary/resolve/52cf8dc3196d03238e3004ef2fd317549d4b965a/mmproj-Inkling-2-Mini-Potato-Ternary-Q4_0.gguf?download=true",
+        "byteLength": 188100256,
+        "sha256": "dff9ff8342037e772612c054560c57ce2b1018ace6b8ff8a936b226e39f2bde9",
+        "imageTokens": 676
+      }
+    },
+    {
+      "family": "m",
+      "variant": "standard",
+      "purpose": "hard",
+      "engine": 1,
+      "quality": 40,
+      "id": "inkling-2-mini-chimachima-q2-k-xxs",
+      "displayName": "Potato L (Inkling 2 Mini, chimachima Q2_K_XXS)",
+      "basedOn": "Inkling 2 Mini by Thinking Machines Lab",
+      "repository": "kaitchup/Inkling-2-Mini-chimachima-kaiPTQ",
+      "revision": "f49c453ec058b3188a15c60831a0e943b00c5e2a",
+      "fileName": "Inkling-2-Mini-chimachima-kaiPTQ-Q2_K_XXS.gguf",
+      "downloadUrl": "https://huggingface.co/kaitchup/Inkling-2-Mini-chimachima-kaiPTQ/resolve/f49c453ec058b3188a15c60831a0e943b00c5e2a/Inkling-2-Mini-chimachima-kaiPTQ-Q2_K_XXS.gguf?download=true",
+      "byteLength": 6497879168,
+      "requiredFreeSpaceBytes": 7571620992,
+      "sha256": "6901c59a340c8b16cd2a382096e703fec964cfa724734cbc1b4bf765ed31dba9",
+      "license": "Apache-2.0",
+      "licenseNotice": "Licensed under the Apache License, Version 2.0.",
+      "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0",
+      "tier": "experimental",
+      "isSelectable": true,
+      "promptTemplate": "embeddedGguf",
+      "thinkingEnabled": false,
+      "thinkingProtocol": "inklingMessages",
+      "contextSize": 4096,
+      "maxOutputTokens": 1024,
+      "stopTokens": [
+        "<|content_model_end_sampling|>"
+      ],
+      "samplingDefaults": {
+        "temperature": 0.7,
+        "topP": 0.95,
+        "topK": 40,
+        "minP": 0.05,
+        "presencePenalty": 0,
+        "repetitionPenalty": 1
+      },
+      "supportedPlatforms": [
+        "android",
+        "ios",
+        "macos"
+      ],
+      "macosExpertCacheMiB": 2048,
+      "iosExpertCacheMiB": 2560,
+      "iosResidentMiB": 2304,
+      "minimumMemoryGB": 8,
+      "androidMinimumMemoryGB": 12,
+      "androidGpu": {
+        "memoryGB": 7,
+        "minimumMemoryGB": 12
+      },
+      "tokenCostMB": 5000,
+      "workingMemoryMB": {
+        "android": 8200,
+        "ios": 4800
+      },
+      "projector": {
+        "fileName": "mmproj-BF16.gguf",
+        "downloadUrl": "https://huggingface.co/kaitchup/Inkling-2-Mini-chimachima-kaiPTQ/resolve/f49c453ec058b3188a15c60831a0e943b00c5e2a/mmproj-BF16.gguf?download=true",
+        "byteLength": 641805760,
+        "sha256": "2c165c78790e78a3f45a2d1e9e931083e52ee69d45ff2a0dc9c281fdf1a666e7",
+        "imageTokens": 676
+      }
+    }
+  ]
+}
