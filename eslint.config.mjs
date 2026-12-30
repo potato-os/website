@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Potato Pocket in the browser, built in its own repository
+    "public/app/**",
   ]),
 ]);
 

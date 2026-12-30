@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 3,
+  "channel": "production",
+  "revision": 0,
+  "models": [
+    {
+      "family": "xs",
+      "variant": "fast",
+      "purpose": "everyday",
+      "engine": 1,
+      "quality": 10,
+      "id": "lfm3-1-7b-potato-ternary",
+      "displayName": "Potato XS (LFM3 1.7B, ternary v0.1)",
+      "basedOn": "LFM3 1.7B by Liquid AI and Triolet by LISN",
+      "repository": "Slomin/LFM3-1.7B-Potato-Ternary",
+      "revision": "cb4a1264f90660f830007db518c57f548e460eb7",
+      "fileName": "LFM3-1.7B-Potato-Ternary.gguf",
+      "downloadUrl": "https://huggingface.co/Slomin/LFM3-1.7B-Potato-Ternary/resolve/cb4a1264f90660f830007db518c57f548e460eb7/LFM3-1.7B-Potato-Ternary.gguf?download=true",
+      "byteLength": 496578496,
+      "requiredFreeSpaceBytes": 1570320320,
+      "sha256": "f303e1591ae9c64746f16dd3ab2664cadaf62bbc78c21d446f76b2b7e43fd6ae",
+      "license": "LFM Open License v1.0",
+      "licenseNotice": "A modified version of Triolet-1.7B by LISN, itself a modified version of LFM3-1.7B by Liquid AI; its pictures file is a modified version of the vision part of LFM3-VL-2B by Liquid AI. Licensed under the LFM Open License v1.0. Commercial use by an entity with annual revenue of US$10 million or more is not licensed.",
+      "licenseUrl": "https://huggingface.co/Slomin/LFM3-1.7B-Potato-Ternary/blob/cb4a1264f90660f830007db518c57f548e460eb7/LICENSE",
+      "tier": "supported",
+      "downloadable": false,
+      "isSelectable": true,
+      "promptTemplate": "embeddedGguf",
+      "thinkingEnabled": false,
+      "thinkingProtocol": "lfm3ThinkTags",
+      "contextSize": 8192,
+      "maxOutputTokens": 1024,
+      "stopTokens": [
+        "<|im_end|>"
+      ],
+      "samplingDefaults": {
+        "temperature": 0.1,
+        "topP": 1.0,
+        "topK": 50,
+        "minP": 0.0,
+        "presencePenalty": 0.0,
+        "repetitionPenalty": 1.1
+      },
+      "supportedPlatforms": [
+        "android",
+        "ios",
+        "macos"
+      ],
+      "minimumMemoryGB": 2,
+      "androidGpu": {
+        "memoryGB": 0.8,
+        "minimumMemoryGB": 4
+      },
+      "tokenCostMB": 560,
+      "workingMemoryMB": {
+        "android": 1700,
+        "ios": 1200
+      },
+      "projector": {
+        "fileName": "mmproj-LFM3-1.7B-Potato-Ternary-Q8_0.gguf",
+        "downloadUrl": "https://huggingface.co/Slomin/LFM3-1.7B-Potato-Ternary/resolve/cb4a1264f90660f830007db518c57f548e460eb7/mmproj-LFM3-1.7B-Potato-Ternary-Q8_0.gguf?download=true",
+        "byteLength": 203031872,
+        "sha256": "b51c53e1557c360145a625e0b9a2f51dc570299591a3a411dcbd33dccb675bd3",
+        "imageTokens": 1024
+      }
+    }
+  ]
+}

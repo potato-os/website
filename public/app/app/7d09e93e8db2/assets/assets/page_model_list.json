@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "channel": "production",
+  "revision": 3,
+  "models": [
+    {
+      "family": "xs",
+      "variant": "fast",
+      "purpose": "everyday",
+      "engine": 1,
+      "quality": 10,
+      "id": "lfm3-1-7b-potato-ternary-v0-2",
+      "displayName": "Potato XS (LFM3 1.7B, ternary v0.2)",
+      "basedOn": "LFM3 1.7B by Liquid AI and Triolet by LISN",
+      "repository": "Slomin/LFM3-1.7B-Potato-Ternary",
+      "revision": "69e27b2f434d8c52821a190329ddc7636686d87a",
+      "fileName": "LFM3-1.7B-Potato-Ternary.gguf",
+      "downloadUrl": "https://huggingface.co/Slomin/LFM3-1.7B-Potato-Ternary/resolve/69e27b2f434d8c52821a190329ddc7636686d87a/LFM3-1.7B-Potato-Ternary.gguf?download=true",
+      "byteLength": 496578496,
+      "requiredFreeSpaceBytes": 600000000,
+      "sha256": "10cdbcb21376f69a2dd6d7a1b366656a3d5731cf379f11f23dce4a2400385e97",
+      "license": "LFM Open License v1.0",
+      "licenseNotice": "A modified version of Triolet-1.7B by LISN, itself a modified version of LFM3-1.7B by Liquid AI; its pictures file is a modified version of the vision part of LFM3-VL-2B by Liquid AI. Licensed under the LFM Open License v1.0. Commercial use by an entity with annual revenue of US$10 million or more is not licensed.",
+      "licenseUrl": "https://huggingface.co/Slomin/LFM3-1.7B-Potato-Ternary/blob/69e27b2f434d8c52821a190329ddc7636686d87a/LICENSE",
+      "tier": "supported",
+      "isSelectable": true,
+      "promptTemplate": "embeddedGguf",
+      "thinkingEnabled": false,
+      "thinkingProtocol": "lfm3ThinkTags",
+      "contextSize": 8192,
+      "maxOutputTokens": 1024,
+      "stopTokens": [
+        "<|im_end|>"
+      ],
+      "samplingDefaults": {
+        "temperature": 0.1,
+        "topP": 1,
+        "topK": 50,
+        "minP": 0,
+        "presencePenalty": 0,
+        "repetitionPenalty": 1.1
+      },
+      "supportedPlatforms": [
+        "web"
+      ]
+    }
+  ]
+}

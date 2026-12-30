@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base href="/app/">
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval' blob:; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; manifest-src 'self'; connect-src 'self' https: http: blob: data:; base-uri 'self'; form-action 'none'">
+  <meta name="potato-build" content="app/7d09e93e8db2/">
+  <!-- What tool/pack_web.dart puts here in a build: the page's policy, and the folder its files are in. -->
+  <!-- Not "viewport-fit=cover": drawn under the gesture bar, Chrome on Android gives the keyboard too little room. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A private AI chat that runs in your browser. No account and no server: the model works on your own device, also without internet.">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#f7f7f5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141517" media="(prefers-color-scheme: dark)">
+  <title>Potato Pocket</title>
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="manifest" href="manifest.json">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Potato Pocket">
+  <style>
+    /* What stands here until the app draws: its ground and, where that takes a while, its potato. */
+    html { background: #f7f7f5; }
+    @media (prefers-color-scheme: dark) { html { background: #141517; } }
+    html, body { height: 100%; margin: 0; }
+    #before { position: fixed; inset: 0; display: grid; place-content: center; justify-items: center; gap: 24px; }
+    #before img { width: 96px; height: 96px; border-radius: 22px; animation: come 300ms 500ms ease-out both; }
+    @keyframes come { from { opacity: 0; } }
+    #again { font: 600 16px/1 system-ui, sans-serif; color: #fff; background: #1b1d21; border: 0; border-radius: 22px; padding: 14px 24px; }
+    #again[hidden] { display: none; }
+    @media (prefers-color-scheme: dark) { #again { color: #141517; background: #f2f2f0; } }
+    noscript { font: 16px/1.5 system-ui, sans-serif; color: #68707c; }
+  </style>
+</head>
+<body>
+  <div id="before">
+    <img src="icons/icon-192.png" alt="Potato Pocket" width="96" height="96">
+    <button id="again" type="button" hidden>Try again</button>
+    <noscript>Potato Pocket needs JavaScript.</noscript>
+  </div>
+  <script src="app/7d09e93e8db2/flutter_bootstrap.js" async></script>
+</body>
+</html>
