@@ -1,4 +1,4 @@
-revision 2, 2026-12-30
+revision 3, 2026-12-30
 
 # Help and contact
 
@@ -31,7 +31,8 @@ thinking off helps too.
 
 This happens with every model, and more often with small ones. Try a larger model,
 turn on thinking, or ask again in other words. Check what matters elsewhere. On
-Android you can report an answer: hold it and choose Report answer.
+Android you can report an answer: tap the three dots under it and choose Report
+answer.
 
 ## A download stopped
 
